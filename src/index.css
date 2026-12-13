@@ -1,0 +1,11 @@
+@import "tailwindcss";
+@theme{--color-indigo:#250B6E;--color-leaf:#27834B;--color-mist:#F5F5F7;--color-ink:#252525;--font-sans:Manrope,system-ui,sans-serif;--radius-card:.5rem}
+body{@apply font-sans text-ink bg-white antialiased}
+h1,h2,h3{@apply font-extrabold tracking-tight text-indigo text-balance}
+h1{@apply text-4xl md:text-6xl} h2{@apply text-3xl md:text-4xl} h3{@apply text-xl}
+:focus-visible{outline:3px solid var(--color-leaf);outline-offset:3px}
+.wrap{@apply mx-auto max-w-7xl px-5 md:px-8}
+.section{@apply py-16 md:py-28}
+.btn{@apply inline-block rounded-card bg-indigo px-6 py-3 font-bold text-white hover:bg-leaf transition-colors}
+.field{@apply mt-1 w-full rounded-card border border-neutral-400 bg-white p-3}
+@media(prefers-reduced-motion:no-preference){.page{animation:in .35s ease}@keyframes in{from{opacity:0}}}
